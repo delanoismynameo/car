@@ -1,18 +1,181 @@
+/* Import Google Fonts from Site Plan */
+@import url("https://fonts.googleapis.com/css?family=Montserrat|Open+Sans");
+
+:root {
+    --primary-color: #BF4342;
+    --secondary-color: #E7D7C1;
+    --accent1-color: #A78A7F;
+    --accent2-color: #FFFFFF;
+    --heading-font: "Montserrat", sans-serif;
+    --paragraph-font: "Open Sans", sans-serif;
+}
+
 body {
-    background-color: rgb(93, 224, 228);
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: medium;
-    margin: 1;
+    background-color: var(--accent2-color);
+    font-family: var(--paragraph-font);
+    color: var(--primary-color);
+    margin: 0;
     padding: 0;
+    font-size: 18px;
 }
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+}
+
 header {
-    background-color: #d6bc5d;
-    display: grid;
-    grid-template-columns: 150px auto;
+    background-color: var(--primary-color);
 }
+
+#nav-logo {
+    height: 54px;       
+    width: auto;
+    position: absolute;
+    left: 0px
+}
+
 nav {
-    
+    background-color: var(--secondary-color);
+    display: flex;
+    justify-content: center;
+    line-height: 3em;
 }
+
+nav a {
+    color: var(--primary-color);
+    text-decoration: none;
+    padding: 0 20px;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+nav a:hover {
+    background-color: var(--primary-color);
+    color: var(--accent2-color);
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 2em;
+}
+
 #hero {
-    background-color: #357eb7;
+    background-color: var(--accent1-color);
+    color: var(--accent2-color);
+    text-align: center;
+    padding: 3em 1em;
+    margin-bottom: 2em;
+}
+
+#hero h1 {
+    color: var(--accent2-color);
+    margin-top: 0;
+}
+
+#hero p {
+    font-size: 1.5em;
+}
+
+/* --- Gallery Grid --- */
+#gallerySec {
+    padding: 2em;
+    text-align: center;
+}
+
+#gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 1em;
+}
+
+#gallery-container img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; 
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#gallery-container img:hover {
+    transform: scale(1.05); 
+}
+
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 1000; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    background-color: rgba(0, 0, 0, 0.8); 
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    max-width: 80%;
+    max-height: 80vh;
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%); 
+    border: 3px solid var(--primary-color);
+}
+
+.close-modal {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: var(--secondary-color);
+    font-size: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-modal:hover {
+    color: var(--primary-color);
+}
+
+#abtSec, #formSec {
+    padding: 0 2em;
+    text-align: center;
+}
+
+#formSec a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--accent2-color);
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-top: 1em;
+}
+
+#formSec a:hover {
+    background-color: var(--accent1-color);
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--accent2-color);
+    text-align: center;
+    padding: 1em 0;
+    margin-top: 2em;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        line-height: 2em;
+    }
+    #nav-logo {
+        position: relative;
+        margin: 10px auto;
+    }
 }

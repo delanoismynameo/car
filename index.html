@@ -4,12 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>S &amp; Q Auto | Main</title>
+    <link rel="icon" href="images/favicon.ico" type="image/ico">
     <link rel="stylesheet" href="styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <script defer src="scripts/car.js"></script>
 </head>
 <body>
     <header>
         <nav>
-            <a class="Nav bar" href="thebeg.html">Home</a>
+            <img id="nav-logo" src="images/logo.png" alt="S & Q Auto Logo" fetchpriority="high">
+            <a class="nav-bar" href="index.html">Home</a>
             <a href="contactus.html">Contact Us</a>
             <a href="aboutus.html">About Us</a>
         </nav>
@@ -21,14 +28,24 @@
             <p>We fix cars for less!</p>
         </div>
 
+        <div id="gallerySec">
+            <h2>Our Work</h2>
+            <div id="gallery-container"></div>
+        </div>
+        
+        <div id="imageModal" class="modal">
+            <span class="close-modal">&times;</span>
+            <img class="modal-content" id="modalImage" alt="Enlarged view">
+        </div>
+
         <div id="formSec">
             <h2>Fill out this google form and you'll hear back from us soon!</h2>
-            <a href="https://forms.gle/XQSfKuwGsz6SZnxs8">Fill form here</a>
+            <a href="https://forms.gle/XQSfKuwGsz6SZnxs8" target="_blank">Fill form here</a>
         </div>
     </main>
     
     <footer>
-        <p>&copy; 2025 Stewart &amp; Quist</p>
+        <p>&copy; 2026 Stewart &amp; Quist</p>
     </footer>
 </body>
 </html>
