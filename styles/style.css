@@ -1,0 +1,18 @@
+body {
+    background-color: rgb(93, 224, 228);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    margin: 1;
+    padding: 0;
+}
+header {
+    background-color: #d6bc5d;
+    display: grid;
+    grid-template-columns: 150px auto;
+}
+nav {
+    
+}
+#hero {
+    background-color: #357eb7;
+}
